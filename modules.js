@@ -1,5 +1,5 @@
 // Compatibility exports. index.js loads individual modules on demand.
-export { startLibrary } from './modules/library.js?v=1.0.6';
+export { startLibrary } from './modules/library.js?v=1.0.8';
 export { startTemporary } from './modules/temporary.js?v=1.0.6';
 export { startHD } from './modules/hd.js?v=1.0.6';
 export { startColor } from './modules/color.js?v=1.0.6';
